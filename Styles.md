@@ -58,4 +58,4 @@ Demo BibTeX structure example:
 </div>
 ```
 
-For more information on the additional capabilities check out the [extras](extra.md).
+For more information on the additional capabilities check out the [extras](../Extras).

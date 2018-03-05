@@ -66,4 +66,4 @@ Demo BibTeX structure example:
 </div>
 ```
 
-For more information on the additional capabilities check out the [extras](../Extras).
+For more information on the additional capabilities check out the [extras](Extras).

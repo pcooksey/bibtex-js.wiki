@@ -7,10 +7,11 @@ Load javascript, add this to your html code (the source bibtex file may not be t
 <script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/b81606e85986fa8ad0eb66954493bc1c0b3d7ab1/src/bibtex_js.js"></script>
 ```
 
-Place BibTeX link into `<bibtex>` tag or insert bibtex text into a (hidden) textarea with `bibtex_input` in the class:
+Place BibTeX link into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `bibtex_input` in the class:
 
 ```html
 <bibtex src="test.bib"></bibtex>
+<bibtex src="text1.bib"></bibtex>
 
 <textarea id="bibtex_input" style="display:none;">
 @book{book1,

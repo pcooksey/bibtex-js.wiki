@@ -30,6 +30,6 @@ That's it!
 
 ### Unless you want to get fancy 
 
-Customize how publications are displayed using [styles](../Styles).
+Customize how publications are displayed using [styles](Styles).
 
-Search entries, hide certain bibtex entries, additional bibtex variables, and more with [extra functionality](../Extras).
+Search entries, hide certain bibtex entries, additional bibtex variables, and more with [extra functionality](Extras).

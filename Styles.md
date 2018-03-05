@@ -40,10 +40,18 @@ BibTeX structure allows for sorting and grouping of entries placed into the temp
 </div>
 ```
 
-Group or sort values along with adding extra information describing information type (string, number) and sorting property (ASC, DESC). BibTeX entries that do not contain the grouping value (ex. year) will be added to "Other Publications" at the end of the grouping.
+Group or sort values along with adding extra information describing
+information type (string, number, date) and sorting property (ASC, DESC). BibTeX entries that do not contain the grouping value (ex. year) will be added to "Other Publications" at the end of the grouping.
 ```html
 <div class="group year" extra="ASC number"></div>
 <div class="sort title" extra="DESC string"></div>
+
+class='group (bibtexkey)'
+clase='sort (bibtexkey)'
+
+extra='(ASC|DESC) string'
+extra='(ASC|DESC) number'
+extra='(ASC|DESC) date'
 ```
 
 Demo BibTeX structure example:

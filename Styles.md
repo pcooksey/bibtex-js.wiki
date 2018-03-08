@@ -66,4 +66,20 @@ Demo BibTeX structure example:
 </div>
 ```
 
+## Academic Style
+
+Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section which will be displayed. You can also use the `|` to include multiple types for a particular section. Example demonstrates how to add custom sections to your page:
+
+```html
+<div class="bibtex_structure">
+  <div class="sections bibtextypekey">
+    <div class="section @article" title="Refereed Articles"></div>
+    <div class="section @book" title="Books"></div>
+    <div class="section @inproceedings" title="Conference and Workshop Papers"></div>
+    <div class="section @misc|@phdthesis|@mastersthesis|@bachelorsthesis|@techreport" title="Other Publications"></div>
+    <div class="templates"></div>
+  </div>
+</div>
+```
+
 For more information on the additional capabilities check out the [extras](Extras).

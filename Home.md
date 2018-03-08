@@ -1,13 +1,12 @@
 # Installing ![BibTeX-js](https://github.com/pcooksey/bibtex-js/blob/master/wiki/logo.png)
 
-Load javascript, add this to your html code (the source bibtex file may not be the most recent):
+Load javascript, add this to your html code (the source bibtex file below may not be the most recent):
 
 ```html
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
-<script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/b81606e85986fa8ad0eb66954493bc1c0b3d7ab1/src/bibtex_js.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/abeec72eb0501d2f6ae41ed4f778b4a60e75984f/src/bibtex_js.js"></script>
 ```
 
-Place BibTeX link into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `bibtex_input` in the class:
+Place BibTeX file link(s) into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `id="bibtex_input"`:
 
 ```html
 <bibtex src="test.bib"></bibtex>
@@ -21,13 +20,25 @@ Place BibTeX link into `<bibtex>` tag(s) or insert bibtex text into a (hidden) t
 </textarea>
 ```
 
-Output will be displayed in the element with id "bibtex_display", add this to HTML:
+Output will be displayed in the element with `id="bibtex_display"`, add this to HTML:
 
 ```html
 <div id="bibtex_display"></div>
 ```
 
 That's it! 
+
+Unless you want to only display a few bibtex entries. Then see the next section.
+
+## Selecting BibTeX Entries ##
+Use the `class` attribute instead of `id`. Include all bibtex keys you want displayed in `bibtexkeys="key1|key2|...|keyN"`. 
+
+See example:
+```html
+<div class="bibtex_display" bibtexkeys="sammet2003programming|bauer1998ubersetzung"></div>
+<div class="bibtex_display" bibtexkeys="parr1995antlr"></div>
+<div class="bibtex_display" bibtexkeys="wiki:chomskyh|sammet2003programming|parr1995antlr"></div>
+```
 
 ### Unless you want to get fancy 
 

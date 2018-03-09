@@ -68,7 +68,7 @@ Demo BibTeX structure example:
 
 ## Academic Style
 
-Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section which will be displayed. You can also use the `|` to include multiple types for a particular section. Example demonstrates how to add custom sections to your page:
+Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section which will be displayed. You can also use the `|` to include multiple types for a particular section. Example below demonstrates how to add custom sections and sort by year in descending order:
 
 ```html
 <div class="bibtex_structure">
@@ -77,7 +77,9 @@ Custom sections for grouping your bibtex file by their type `class="sections bib
     <div class="section @book" title="Books"></div>
     <div class="section @inproceedings" title="Conference and Workshop Papers"></div>
     <div class="section @misc|@phdthesis|@mastersthesis|@bachelorsthesis|@techreport" title="Other Publications"></div>
-    <div class="templates"></div>
+    <div class="sort year" extra="DESC date">
+      <div class="templates"></div>
+    </div>
   </div>
 </div>
 ```

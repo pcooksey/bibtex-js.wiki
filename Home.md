@@ -3,7 +3,7 @@
 Load javascript, add this to your html code (the source bibtex file below may not be the most recent):
 
 ```html
-<script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/abeec72eb0501d2f6ae41ed4f778b4a60e75984f/src/bibtex_js.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/15b6bfdcc87679f7dcf4e157a3dcb8f193d50560/src/bibtex_js.js"></script>
 ```
 
 Place BibTeX file link(s) into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `id="bibtex_input"`:

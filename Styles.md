@@ -65,20 +65,50 @@ Demo BibTeX structure example:
   </div>
 </div>
 ```
+#### Custom group headers
+
+Use `class='title'` within the group div. The example below demonstrates using `h2` headers rather than the default `h1`.
+
+```html
+<div class="bibtex_structure">
+  <div class="group year" extra="ASC number">
+    <h2 class="title"></h2>
+    <div class="templates"></div>
+  </div>
+</div>
+```
+
 
 ## Academic Style
 
-Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section which will be displayed. You can also use the `|` to include multiple types for a particular section. Example below demonstrates how to add custom sections and sort by year in descending order:
+Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section as the first element in the section div. You can also use the `|` to include multiple types for a particular section. Example below demonstrates how to add custom sections and sort by year in descending order:
 
 ```html
 <div class="bibtex_structure">
   <div class="sections bibtextypekey">
-    <div class="section @article" title="Refereed Articles"></div>
-    <div class="section @book" title="Books"></div>
-    <div class="section @inproceedings" title="Conference and Workshop Papers"></div>
-    <div class="section @misc|@phdthesis|@mastersthesis|@bachelorsthesis|@techreport" title="Other Publications"></div>
-    <div class="sort year" extra="DESC date">
-      <div class="templates"></div>
+    <div class="section @article">
+      <h1>Refereed Articles</h1>
+      <div class="sort year" extra="ASC number">
+        <div class="templates"></div>
+      </div>
+    </div>
+    <div class="section @book">
+      <h1>Books</h1>
+      <div class="sort year" extra="ASC number">
+        <div class="templates"></div>
+      </div>
+    </div>
+    <div class="section @inproceedings">
+      <h1>Conference and Workshop Papers</h1>
+      <div class="sort year" extra="ASC number">
+        <div class="templates"></div>
+      </div>
+    </div>
+    <div class="section @misc|@phdthesis|@mastersthesis|@bachelorsthesis|@techreport">
+      <h1>Other Publications</h1>
+      <div class="sort year" extra="ASC number">
+        <div class="templates"></div>
+      </div>
     </div>
   </div>
 </div>

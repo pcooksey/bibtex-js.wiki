@@ -1,4 +1,4 @@
-# Customized Formatting for Authors
+# Customized Formatting
 
 A detailed understanding on how bibtex processes names can be found [here](https://www.tug.org/TUGboat/tb27-2/tb87hufflen.pdf), but for the most part that will be unnecessary.
 
@@ -50,6 +50,14 @@ CSS can then used to underline and increase the font of any occurrence of the cl
 ```
 
 The individual components of each name can be formatted in a similar fashion if needed.
+
+## Limit Authors (et al.)
+In the `class="author"` span add the attribute `max` with the maximum number of authors to print. An appropriate `et al.` will be added at the end of long author lists. Example:
+```html
+<div class="bibtex_template">
+     <span class="author" max="1"></span>
+</div>
+```
 
 ## References
 1. Hufflen, Jean-Michel. “Names in Bib TEX and Ml Bib.” (2006).

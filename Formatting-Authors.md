@@ -8,13 +8,13 @@ A detailed understanding on how bibtex processes names can be found [here](https
 
 These four components are:
 ```html
-<span class="first"></span>
+<span class="first"></span> <!-- <span class="first_initial"></span> -->
 <span class="von"></span>
 <span class="last"></span>
 <span class="junior"></span>
 ```
 
-These four components can be added inside the `author` span to create various formatting styles. <b>Note: </b> not all four components needed to be added. If none are added a default behavior for formatting is used and the names will be printed out as they appear in the bib file.
+These four components can be added inside the `author` span to create various formatting styles. The `first_initial` component is used to print only the initials of the first name. <b>Note: </b> not all four components needed to be added. If none are added a default behavior for formatting is used and the names will be printed out as they appear in the bib file.
 
 Example (`von Last, Jr., First`):
 ```html

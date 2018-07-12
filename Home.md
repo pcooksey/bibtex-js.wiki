@@ -28,7 +28,7 @@ Output will be displayed in the element with `id="bibtex_display"`, add this to 
 
 That's it! 
 
-Unless you want to only display a few bibtex entries. Then see the next section.
+Unless you want to only display a few bibtex entries. Then see the next section. If you would like finer control or search abilities check out the [last section](#unless-you-want-to-get-fancy).
 
 ## Selecting BibTeX Entries ##
 Use the `class` attribute instead of `id`. Include all bibtex keys you want displayed in `bibtexkeys="key1|key2|...|keyN"`. 
@@ -40,7 +40,7 @@ See example:
 <div class="bibtex_display" bibtexkeys="wiki:chomskyh|sammet2003programming|parr1995antlr"></div>
 ```
 
-### Unless you want to get fancy 
+## Unless you want to get fancy 
 
 Customize how publications are displayed using [styles](Styles).
 

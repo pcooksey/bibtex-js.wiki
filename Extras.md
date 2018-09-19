@@ -60,6 +60,8 @@ The cases for needing a variable are rare but the bibtexkey provides a unique id
 
 `BIBTEXRAW` The bibtex raw format.
 
+`BIBTEXTYPEKEY` The bibtex entry type (`@NAME` capitalized by bibtex_js). Examples: `@BOOK` or `@ARTICLE`
+
 `BIBTEXTYPE`
 ```
 if (@INCOLLECTION") {

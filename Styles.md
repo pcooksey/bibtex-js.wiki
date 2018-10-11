@@ -15,6 +15,12 @@ Check if an entry value `year` exist before printing the value in the inner span
 <span class="if !year">Missing the year,</span>
 ```
 
+Check if an _entry type_ equals a **value** using the `==` in the if statement. The **value** is case sensitive when determining the equality.
+```html
+<span class="if BIBTEXTYPEKEY==@ARTICLE">Article</span>
+<span class="if BIBTEXTYPEKEY==@BOOK">Book</span>
+```
+
 Demo BibTeX template example:
 ```html
 <div class="bibtex_template">

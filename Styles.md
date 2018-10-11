@@ -9,19 +9,33 @@ BibTeX template defines what each entry will look like when printed.
   </div>
 ```
 
+### If-else
 Check if an entry value `year` exist before printing the value in the inner span (hidden otherwise). Also check if an entry value doesn't exist `!year` before printing. This is a simple way of having an `if else` statement in the bibtex_template.
 ```html
 <span class="if year"><span class="year"></span>,</span>
 <span class="if !year">Missing the year,</span>
 ```
 
-Check if an _entry type_ equals a **value** using the `==` in the if statement. The **value** is case sensitive when determining the equality.
+### Operators
+Checking for equality would utilize `==`, e.g., _entrytype_ `==` **value**. The **value** is case sensitive when determining the equality.
 ```html
 <span class="if BIBTEXTYPEKEY==@ARTICLE">Article</span>
 <span class="if BIBTEXTYPEKEY==@BOOK">Book</span>
 ```
 
-Demo BibTeX template example:
+Checking `or` would utilize `||`:
+```html
+<span class="if entrykey1 || entrykey2">Text</span>
+```
+
+Checking `and` would utilize multiple ifs:
+```html
+<span class="if entrykey1">
+  <span class="if entrykey2">Text</span>
+</span>
+```
+
+### Demo BibTeX template example:
 ```html
 <div class="bibtex_template">
   <div class="if author" style="font-weight: bold;">

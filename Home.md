@@ -42,6 +42,6 @@ See example:
 
 ## Unless you want to get fancy 
 
-Customize how publications are displayed using [templates](../Customizable-Template).
+Customize how publications are displayed using [templates](Customizable-Template).
 
-Search entries, hide certain bibtex entries, additional bibtex variables, and more with [extra functionality](../Extras).
+Search entries, hide certain bibtex entries, additional bibtex variables, and more with [extra functionality](Extras).

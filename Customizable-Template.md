@@ -1,11 +1,19 @@
-# Customize publications
+# Customize Publications
 The default style for each entry can be specified explicitly using the below template system in you html code.
 
-## BibTex template
+## BibTex Template
 
 BibTeX template defines what each entry will look like when printed.
 ```html
   <div class="bibtex_template">
+  </div>
+```
+
+### Print
+To print values use the name of a bibtex entry, e.g., `year`, in the `class` of an html element. The example below shows how the year can be printed within the bibtex_template.
+```html
+  <div class="bibtex_template">
+    <span class="year"></span>
   </div>
 ```
 
@@ -35,7 +43,7 @@ Checking `and` would utilize multiple ifs:
 </span>
 ```
 
-### Demo BibTeX template example:
+### BibTeX Template Example:
 ```html
 <div class="bibtex_template">
   <div class="if author" style="font-weight: bold;">
@@ -52,6 +60,7 @@ Checking `and` would utilize multiple ifs:
   </div>
 </div>
 ```
+
 ## BibTex Structure
 BibTeX structure allows for sorting and grouping of entries placed into the templates div (increases run time).
 ```html
@@ -74,7 +83,7 @@ extra='(ASC|DESC) number'
 extra='(ASC|DESC) date'
 ```
 
-Demo BibTeX structure example:
+BibTeX Structure Example:
 ```html
 <div class="bibtex_structure">
   <div class="group year" extra="ASC number">
@@ -85,7 +94,7 @@ Demo BibTeX structure example:
   </div>
 </div>
 ```
-#### Custom group headers
+#### Custom Group Headers
 
 Use `class='title'` within the group div. The example below demonstrates using `h2` headers rather than the default `h1`.
 

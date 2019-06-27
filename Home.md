@@ -6,7 +6,7 @@ Load javascript, add this to your html code (the source BibTex file below may no
 <script type="text/javascript" src="https://cdn.rawgit.com/pcooksey/bibtex-js/5ccf967/src/bibtex_js.js"></script>
 ```
 
-Place BibTeX file link(s) into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `id="bibtex_input"`. They will all be combined together if you choose to use multiple inputs:
+Place BibTeX file link(s) into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `id="bibtex_input"`. They will all be combined together if you use multiple inputs:
 
 ```html
 <bibtex src="test.bib"></bibtex>
@@ -28,12 +28,19 @@ Output will be displayed in the element with `id="bibtex_display"`, add this to 
 
 That's it! 
 
-Unless you want to only display a few bibtex entries. Then see the next section. If you would like finer control or search abilities check out the [last section](#unless-you-want-to-get-fancy).
+Unless you want to only display a few bibtex entries. Then see the next section. 
+
+If you would like finer control or search abilities check out the [last section](#unless-you-want-to-get-fancy).
 
 ## Selecting BibTeX Entries ##
-Use the `class` attribute instead of `id` for multiple displays. Then use any BibTex field to select the entries with the format `field="regex value"`. 
+Use the `class` attribute instead of `id` for multiple displays. Select entries based on any BibTeX field, i.e, author, title, or our custom field like bibtexkey, see [additional BibTeX fields](https://github.com/pcooksey/bibtex-js/wiki/Extras#additional-bibtex-fields). The value is interpreted as a regex expression letting the selection criteria be very open ended.
 
-Include all BibTex keys you want displayed with `bibtexkey="key1|key2|...|keyN"`:
+Format:
+```html
+<div class="bibtex_display" field_name="regex expression"></div>
+```
+### Examples:
+Include all BibTeX keys you want displayed with `bibtexkey="key1|key2|...|keyN"`:
 ```html
 <div class="bibtex_display" bibtexkey="sammet2003programming|bauer1998ubersetzung"></div>
 <div class="bibtex_display" bibtexkey="parr1995antlr"></div>

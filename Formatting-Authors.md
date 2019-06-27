@@ -30,6 +30,16 @@ The value (of any of the four components) is added to the end of any text alread
 =
 <span class="first">, Name</span> 
 ```
+## Conjunction Formatting
+The conjunction used for the final author in a list of authors can be specified as shown:
+
+```html
+<span class="author" conjunction=", and"></span>
+or 
+<span class="author" conjunction=" et"></span>
+or
+<span class="author" conjunction=" und"></span>
+```
 
 ## CSS Formatting
 The entire author's name is surrounded by a span with the full author's name in the `class` attribute. This is very useful for added css formatting to particular author within the bibtex entries.

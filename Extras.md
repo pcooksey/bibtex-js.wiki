@@ -34,7 +34,7 @@ Adding the `bibtex_search` class to an input tag allows the user to search anyth
 
 ## Variable access:
 
-The class `bibtexVar` prints a bibtex entry value within the tag's attributes. The `extra` field defines what value(s) to use ex., the key associate with bibtex entry `BIBTEXKEY`. In any of the attributes use `+BIBTEXKEY+` for where it should print the value. In our example, the papers are stored with the bibtex key as the file name so the template system will generate the link to the page for each bibtex entry. 
+The class `bibtexVar` prints any bibtex entry value within the HTML elements attributes. The `extra` field defines what value to use e.g., the key associate with bibtex entry `BIBTEXKEY`. In any of the attributes use `+BIBTEXKEY+` and the value will be printed there. In our example, the papers are stored with the bibtex key as the file name so the template system will generate the link to the page for each bibtex entry. 
 ```html
 <a class="bibtexVar" href="http://www.website.edu/person/papers/+BIBTEXKEY+.pdf" extra="BIBTEXKEY">
 ```
@@ -43,7 +43,7 @@ The cases for needing a variable are rare but the bibtexkey provides a unique id
 ```html
 <div>
 <a class="bibtexVar" role="button" data-toggle="collapse" href="#bib+BIBTEXKEY+" 
-            aria-expanded="false" aria-controls="bib+BIBTEXKEY+" extra="BIBTEXKEY">
+            aria-expanded="false" aria-controls="bib+BIBTEXKEY+" extra="BIBTEXKEY" bibtexjs-css-escape>
 	[bib]
 </a>
 </div>
@@ -52,6 +52,14 @@ The cases for needing a variable are rare but the bibtexkey provides a unique id
 	<pre><span class="bibtexraw noread"></span></pre>
   </div>
 </div>
+```
+
+The optional `bibtexjs-css-escape` attribute for `bibtexVar` is used to escape the characters that are not valid for javascript or other use cases. Example:
+```html
+<div class="bibtexVar" test="+BIBTEXKEY+" extra="BIBTEXKEY"></div>
+<!-- Becomes: <div class="bibtexVar" test="2017:book:author" extra="BIBTEXKEY"></div> -->
+<div class="bibtexVar" test="+BIBTEXKEY+" extra="BIBTEXKEY" bibtexjs-css-escape></div>
+<!-- Becomes: <div class="bibtexVar" test="2017\:book\:author" extra="BIBTEXKEY"></div> -->
 ```
 
 ## Additional bibtex fields

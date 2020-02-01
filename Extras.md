@@ -3,3 +3,4 @@ This page is mostly kept for posterity reasons as `extras` was very vague. But h
 1. [Search methods](Search-methods)
 2. [Variable Access](Variable-Access)
 3. [Additional BibTeX Fields](Additional-BibTeX-Fields)
+4. [Formatting Authors](Formatting-Authors)

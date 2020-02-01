@@ -1,4 +1,3 @@
-# Search methods:
 Multiple search fields are combined together to find the intersection of the bibtex entries. If the value(s) being searched are not in a bibtex entry then it is hidden from view.
 
 We define a search field with the class `bibtex_search`. Add options with values to be searched. The values are interpreted using regular expressions i.e., `Multi-robot|multirobot|soccer` finds the OR of the three strings. Regular expressions can only find the combination of bibtex entries rather than their intersection.

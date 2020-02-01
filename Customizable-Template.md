@@ -27,8 +27,8 @@ Check if an entry value `year` exist before printing the value in the inner span
 ### Operators
 Checking for equality would utilize `==`, e.g., _entrytype_ `==` **value**. The **value** is case sensitive when determining the equality.
 ```html
-<span class="if BIBTEXTYPEKEY==@ARTICLE">Article</span>
-<span class="if BIBTEXTYPEKEY==@BOOK">Book</span>
+<span class="if BIBTEXTYPEKEY==ARTICLE">Article</span>
+<span class="if BIBTEXTYPEKEY==BOOK">Book</span>
 ```
 
 Checking `or` would utilize `||`:
@@ -110,30 +110,30 @@ Use `class='title'` within the group div. The example below demonstrates using `
 
 ## Academic Style
 
-Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `@article`). Then create a `title` for each section as the first element in the section div. You can also use the `|` to include multiple types for a particular section. Example below demonstrates how to add custom sections and sort by year in descending order:
+Custom sections for grouping your bibtex file by their type `class="sections bibtextypekey"`. Define as many `section` divs within by their respective types (ex: `article`). Then create a `title` for each section as the first element in the section div. You can also use the `|` to include multiple types for a particular section. Example below demonstrates how to add custom sections and sort by year in descending order:
 
 ```html
 <div class="bibtex_structure">
   <div class="sections bibtextypekey">
-    <div class="section @article">
+    <div class="section article">
       <h1>Refereed Articles</h1>
       <div class="sort year" extra="ASC number">
         <div class="templates"></div>
       </div>
     </div>
-    <div class="section @book">
+    <div class="section book">
       <h1>Books</h1>
       <div class="sort year" extra="ASC number">
         <div class="templates"></div>
       </div>
     </div>
-    <div class="section @inproceedings">
+    <div class="section inproceedings">
       <h1>Conference and Workshop Papers</h1>
       <div class="sort year" extra="ASC number">
         <div class="templates"></div>
       </div>
     </div>
-    <div class="section @misc|@phdthesis|@mastersthesis|@bachelorsthesis|@techreport">
+    <div class="section misc|phdthesis|mastersthesis|bachelorsthesis|techreport">
       <h1>Other Publications</h1>
       <div class="sort year" extra="ASC number">
         <div class="templates"></div>

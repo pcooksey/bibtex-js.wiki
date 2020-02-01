@@ -1,5 +1,3 @@
-# Additional BibTeX Fields
-
 `BIBTEXKEY` The bibtex entry key.
 
 `BIBTEXRAW` The bibtex raw format.

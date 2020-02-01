@@ -68,7 +68,7 @@ The optional `bibtexjs-css-escape` attribute for `bibtexVar` is used to escape t
 
 `BIBTEXRAW` The bibtex raw format.
 
-`BIBTEXTYPEKEY` The bibtex entry type (`@NAME` capitalized by bibtex_js). Examples: `@BOOK` or `@ARTICLE`
+`BIBTEXTYPEKEY` The bibtex entry type (`NAME` capitalized by bibtex_js). Examples: `BOOK` or `ARTICLE`
 
 `BIBTEXTYPE`
 ```

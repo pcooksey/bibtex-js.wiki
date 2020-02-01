@@ -1,5 +1,3 @@
-# Variable access:
-
 The class `bibtexVar` prints any bibtex entry value within the HTML elements attributes. The `extra` field defines what value to use e.g., the key associate with bibtex entry `BIBTEXKEY`. In any of the attributes use `+BIBTEXKEY+` and the value will be printed there. In our example, the papers are stored with the bibtex key as the file name so the template system will generate the link to the page for each bibtex entry. 
 ```html
 <a class="bibtexVar" href="http://www.website.edu/person/papers/+BIBTEXKEY+.pdf" extra="BIBTEXKEY">

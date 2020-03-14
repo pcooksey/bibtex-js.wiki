@@ -30,6 +30,16 @@ The value (of any of the four components) is added to the end of any text alread
 =
 <span class="first">, Name</span> 
 ```
+
+#### Attribute `bibtex-js-rif` (remove if first)
+This attribute checks that some author element was printed before otherwise anything inside the span is erased. The example below shows how the the space in the `last` span is removed when the author of a bib entry only has a last name.
+```html
+<!-- Author only has a last name: LastName -->
+<span class="first"></span><span class="last" bibtex-js-rif> </span>
+=
+<span class="last" bibtex-js-rif>LastName</span>
+<!-- So the space was removed because "last" was first element printed -->
+```
 ## Conjunction Formatting
 The conjunction used for the final author in a list of authors can be specified as shown:
 

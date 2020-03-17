@@ -24,6 +24,27 @@ Any bibtex field can be used to generate lists. Also the information is gathered
   <option value="">Search {bibtex entry name}</option>
 </select>
 ```
+### Sorting
+The sorting uses the [localeCompare](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare) javascript function. If you'd like to change the sorting use the following attributes:
+
+1. `bibtex_sort_language` sets the language preference for sorting.
+2. `bibtex_sort_options` supports any of the optional parameters that `localeCompare` takes, provided in a comma separated list of `variable:value`.
+
+Example:
+```html
+<!-- Sorting by the Swedish language -->
+<select class="bibtex_search bibtex_generate_author"
+            search="author" bibtex_sort_language="sv">
+      <option value="">Search Author</option>
+</select>
+
+<!-- Sorting by numeric values rather than letters -->
+<select class="bibtex_search bibtex_generate_title"
+            search="title" bibtex_sort_options="numeric: true">
+      <option value="">Search Title</option>
+</select>
+```
+Of course you don't need to set any of these extra attributes if you just want the default behavior.
 
 ## Search bar
 Adding the `bibtex_search` class to an input tag allows the user to search anything. The values are split up by spaces and then each is interpreted as a regular expressions.

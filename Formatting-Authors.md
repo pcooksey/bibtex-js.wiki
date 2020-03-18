@@ -79,5 +79,20 @@ In the `class="author"` span add the attribute `max` with the maximum number of 
 </div>
 ```
 
+## Clickable Authors
+Adding clickable links around individual authors is as easy as adding `<a>` around the inner components of the `author` span. Below is an example that highlights the flexibility of this approach by using the search abilities of BibTex-js within the `onclick` attribute of the `<a>` element. Once clicked, the webpage will only show bibtex entries that contain that particular author's name. 
+```html
+<!-- Note: Spacing out for clarity normally keep all your span elements on the same line -->
+<div class="bibtex_template">
+  <div class="if author">
+    <span class="author">
+      <a onclick="(new BibTeXSearcher()).searcher(this.innerText || this.textContent, true)">
+        <span class="first"></span><span class="last"> </span>
+      </a>
+    </span>
+  </div>
+</div>
+```
+
 ## References
 1. Hufflen, Jean-Michel. “Names in Bib TEX and Ml Bib.” (2006).

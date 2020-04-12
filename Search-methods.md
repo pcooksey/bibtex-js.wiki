@@ -44,6 +44,16 @@ Example:
       <option value="">Search Title</option>
 </select>
 ```
+### Splitting up a BibTeX field using custom separator
+Let's say you have a BibTeX field with keywords separated by commas. If you want to generate a list of `keywords` from this field, you would use the `bibtex_split_by` field as shown in the example below:
+```html
+<!-- Generate a list of keywords from BibTeX field -->
+<select class="bibtex_search bibtex_generate_{keywords}"
+            search="{keywords}" bibtex_split_by=", ">
+      <option value="">Keywords</option>
+</select>
+```
+ 
 Of course you don't need to set any of these extra attributes if you just want the default behavior.
 
 ## Search bar

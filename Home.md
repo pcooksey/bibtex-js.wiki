@@ -1,9 +1,11 @@
 # Installing ![BibTeX-js](https://github.com/pcooksey/bibtex-js/blob/master/wiki/logo.png)
 
-Load javascript, add this to your html code (the source BibTex file below may not be the most recent):
+Load BibTeX-js by add one of following to your html code (standard or minified):
 
 ```html
 <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js@1.0.0/src/bibtex_js.js"></script>
+<!-- Or include minified version -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js@1.0.0/src/bibtex_js.min.js"></script>
 ```
 
 Place BibTeX file link(s) into `<bibtex>` tag(s) or insert bibtex text into a (hidden) textarea with `id="bibtex_input"`. They will all be combined together if you use multiple inputs:
